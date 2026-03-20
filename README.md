@@ -1,2 +1,3 @@
-# nova-health-tracker-omum
-Automated issue comment bot repository
+# Nova Health Tracker Omum
+
+Automated issue comment bot repository.
